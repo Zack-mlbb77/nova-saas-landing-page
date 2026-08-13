@@ -1,0 +1,377 @@
+:root {
+    --bg: #07070a;
+    --bg2: #0b0b10;
+    --purple: #8b5cf6;
+    --text: #fff;
+    --muted: #71717a;
+    --border: rgba(255,255,255,.08);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Inter", sans-serif;
+    color: white;
+    background: var(--bg);
+}
+
+a {
+    text-decoration: none;
+}
+
+.nova-navbar {
+    padding: 17px 0;
+    background: rgba(7,7,10,.82);
+    backdrop-filter: blur(18px);
+    border-bottom: 1px solid var(--border);
+}
+
+.nova-logo {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    color: white !important;
+    font-size: 21px;
+    font-weight: 800;
+}
+
+.logo-icon {
+    width: 36px;
+    height: 36px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    background: linear-gradient(135deg,#8b5cf6,#6366f1);
+}
+
+.navbar-nav {
+    gap: 5px;
+}
+
+.nav-link {
+    color: #71717a !important;
+    font-size: 13px;
+    padding: 9px 13px !important;
+}
+
+.nav-link.active,
+.nav-link:hover {
+    color: white !important;
+}
+
+.navbar-actions {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.login-link {
+    color: #a1a1aa;
+    font-size: 13px;
+}
+
+.nova-btn {
+    padding: 11px 18px;
+    border-radius: 10px;
+    background: linear-gradient(135deg,#8b5cf6,#6366f1);
+    color: white !important;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.navbar-toggler {
+    color: white;
+    border: 1px solid var(--border);
+}
+
+
+/* HERO */
+
+.pricing-hero {
+    padding: 190px 0 90px;
+    text-align: center;
+    background:
+        radial-gradient(circle at 50% 30%,
+        rgba(139,92,246,.12),
+        transparent 42%);
+}
+
+.hero-content > span,
+.faq-heading > span {
+    color: #a78bfa;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.hero-content h1 {
+    margin: 20px 0;
+    font-size: clamp(45px,6vw,72px);
+    line-height: 1;
+    letter-spacing: -3px;
+}
+
+.hero-content h1 strong {
+    color: #a78bfa;
+}
+
+.hero-content p {
+    color: #71717a;
+    font-size: 13px;
+    margin-bottom: 30px;
+}
+
+
+/* TOGGLE */
+
+.billing-toggle {
+    display: inline-flex;
+    padding: 5px;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    background: #101016;
+}
+
+.billing-btn {
+    border: 0;
+    padding: 10px 18px;
+    border-radius: 8px;
+    color: #71717a;
+    background: transparent;
+    font-family: inherit;
+    font-size: 11px;
+    cursor: pointer;
+}
+
+.billing-btn.active {
+    color: white;
+    background: #1b1b24;
+    box-shadow: 0 5px 15px rgba(0,0,0,.2);
+}
+
+.billing-btn small {
+    margin-left: 5px;
+    color: #34d399;
+    font-size: 8px;
+}
+
+
+/* PRICING */
+
+.pricing-section {
+    padding: 50px 0 120px;
+    background: var(--bg2);
+}
+
+.price-card {
+    position: relative;
+    height: 100%;
+    padding: 35px;
+    border: 1px solid var(--border);
+    border-radius: 22px;
+    background: linear-gradient(145deg,#131319,#0c0c11);
+    transition: .35s;
+}
+
+.price-card:hover {
+    transform: translateY(-8px);
+    border-color: rgba(139,92,246,.25);
+}
+
+.price-card.featured {
+    border-color: rgba(139,92,246,.45);
+    box-shadow: 0 0 60px rgba(139,92,246,.08);
+}
+
+.popular {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    padding: 6px 10px;
+    border-radius: 20px;
+    background: rgba(139,92,246,.13);
+    color: #a78bfa;
+    font-size: 7px;
+    font-weight: 700;
+}
+
+.plan-label {
+    color: #a78bfa;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.price-card h2 {
+    margin: 15px 0 10px;
+    font-size: 23px;
+}
+
+.plan-description {
+    min-height: 42px;
+    color: #71717a;
+    font-size: 11px;
+    line-height: 1.7;
+}
+
+.price {
+    display: flex;
+    align-items: baseline;
+    gap: 3px;
+    margin: 25px 0 8px;
+}
+
+.price span {
+    font-size: 18px;
+}
+
+.price strong {
+    font-size: 52px;
+    letter-spacing: -3px;
+}
+
+.price small {
+    color: #71717a;
+    font-size: 10px;
+}
+
+.custom-price strong {
+    font-size: 40px;
+}
+
+.billed {
+    color: #52525b;
+    font-size: 8px;
+}
+
+.price-btn {
+    width: 100%;
+    display: block;
+    text-align: center;
+    padding: 13px;
+    border-radius: 10px;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.price-btn.primary {
+    color: white;
+    background: linear-gradient(135deg,#8b5cf6,#6366f1);
+}
+
+.price-btn.secondary {
+    color: #d4d4d8;
+    border: 1px solid var(--border);
+    background: rgba(255,255,255,.025);
+}
+
+.price-card hr {
+    border-color: var(--border);
+    margin: 28px 0;
+}
+
+.price-card h4 {
+    font-size: 10px;
+    color: #a1a1aa;
+}
+
+.price-card ul {
+    list-style: none;
+    padding: 0;
+    margin-top: 20px;
+}
+
+.price-card li {
+    color: #71717a;
+    font-size: 10px;
+    margin-bottom: 13px;
+}
+
+.price-card li i {
+    color: #8b5cf6;
+    margin-right: 8px;
+}
+
+
+/* FAQ */
+
+.faq-section {
+    padding: 110px 0;
+}
+
+.faq-heading {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.faq-heading h2 {
+    margin-top: 12px;
+    font-size: 42px;
+}
+
+.accordion {
+    max-width: 800px;
+    margin: auto;
+}
+
+.accordion-item {
+    border: 1px solid var(--border) !important;
+    margin-bottom: 10px;
+    border-radius: 12px !important;
+    overflow: hidden;
+    background: #101016 !important;
+}
+
+.accordion-button {
+    color: #d4d4d8 !important;
+    background: #101016 !important;
+    box-shadow: none !important;
+    font-size: 12px;
+}
+
+.accordion-button::after {
+    filter: invert(1);
+}
+
+.accordion-body {
+    color: #71717a;
+    background: #101016;
+    font-size: 11px;
+    line-height: 1.8;
+}
+
+
+@media(max-width:991px) {
+
+    .navbar-actions {
+        justify-content: center;
+        margin-top: 15px;
+    }
+
+    .navbar-nav {
+        text-align: center;
+        margin-top: 15px;
+    }
+
+}
+
+@media(max-width:600px) {
+
+    .pricing-hero {
+        padding-top: 150px;
+    }
+
+    .hero-content h1 {
+        letter-spacing: -2px;
+    }
+
+    .price-card {
+        padding: 28px;
+    }
+
+}
